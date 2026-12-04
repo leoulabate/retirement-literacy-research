@@ -16,3 +16,7 @@ For each pattern: capture the explanation members actually receive, identify the
 ## Why it matters
 
 Financial literacy programs teach concepts. Plan support reveals comprehension, at the moment of decision, with real money attached. That is a better laboratory, and this research treats it as one.
+
+## The product lens
+
+Plan documents are product copy, and comprehension is their conversion metric. This research applies a product standard to financial communication: test the explanation against the user's own words, iterate until it survives contact with a real decision.
