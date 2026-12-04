@@ -1,15 +1,18 @@
 # Retirement Literacy Research
 
-A research project on the gap between how retirement plans are explained and how members understand them.
+Members of retirement plans make permanent decisions about their money using explanations they only half understood. Supporting a 401(k) plan daily, I hear the same misunderstandings recur so reliably that they stop looking like individual confusion and start looking like a design flaw in how plans are explained. This project catalogues them.
 
-## The question
-Supporting 401(k) plan members daily, the same misunderstandings repeat: what a rollover actually moves, why a loan is not free money, how contribution changes compound, what a withdrawal costs in taxes and penalties. This project catalogues those patterns and tests plainer ways to explain them.
+## Recurring patterns
 
-## Focus areas
-- Enrollments and contributions: why defaults decide more than decisions do
-- Transfers and rollovers: where members lose track of their own money
-- Loans and withdrawals: the true cost, explained before the signature
-- Plain-language testing: one concept, one sentence, checked against what the member repeats back
+- **The rollover fog:** members move money between plans and providers without a clear picture of where it sits mid-transfer, or what they may have cashed out by accident
+- **The loan illusion:** a plan loan framed as borrowing from yourself hides the repayment risk and the tax hit if employment ends mid-loan
+- **Contribution drift:** members set a contribution rate once, at hire, and never revisit it, so the default quietly becomes the plan
+- **Withdrawal surprise:** taxes and penalties on early withdrawals are disclosed everywhere and understood almost nowhere, until the statement arrives
 
-## Status
-Ongoing research notes from frontline plan support.
+## Approach
+
+For each pattern: capture the explanation members actually receive, identify the exact point it loses them, and rewrite it at the length of one honest conversation. The test is simple. If the member can play the explanation back accurately in their own words, it worked. If not, the words change, not the member.
+
+## Why it matters
+
+Financial literacy programs teach concepts. Plan support reveals comprehension, at the moment of decision, with real money attached. That is a better laboratory, and this research treats it as one.
